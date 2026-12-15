@@ -14,3 +14,7 @@ Or open this link with uBlock Origin installed:
 [subscribe](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fraw.githubusercontent.com%2Fztancrell%2Fyoutube-minimal%2Fmain%2Fminimal.txt&title=minimal%20youtube)
 
 The list updates daily (`Expires: 1 day`).
+
+## License
+
+GPL-3.0; see [LICENSE](LICENSE).
