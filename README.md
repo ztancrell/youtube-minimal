@@ -1,7 +1,6 @@
 # youtube-minimal
 
-> [!NOTE]
-> **AI-assisted** <sup>[About my tags](https://github.com/ztancrell)</sup>
+[![AI-assisted](https://raw.githubusercontent.com/ztancrell/ztancrell/main/imgs/ai-assisted.svg)](https://github.com/ztancrell)
 
 A uBlock Origin filter list that makes YouTube less bloated, more minimal and lightweight.
 
